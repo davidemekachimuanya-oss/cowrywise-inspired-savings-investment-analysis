@@ -76,4 +76,10 @@ The dataset is synthetic and designed for analytical practice. Findings should n
 
 ## Author
 
+**Chimuanya David Genesis**
+
+Aspiring Data Analyst | BSc Statistics
+
+GitHub: [davidemekachimuanya-oss](https://github.com/davidemekachimuanya-oss)
+
 An independent data analytics portfolio project.
